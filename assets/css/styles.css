@@ -1,0 +1,107 @@
+:root {
+    --color_white: #ffffff;
+    --color_black: #000000;
+    --color_beige: #a89f97;
+    --color_light_grey: #aaa;
+    --color_grey: #666;
+    --color_dark_grey: #444;
+    --color_light_blue: #5763ed;
+    --color_green: #1b9f2f;
+
+    --color_black_transp: rgba(0, 0, 0, 0.1);
+    --color_black_semi_transp: rgba(0, 0, 0, 0.6);
+}
+
+/* Universal styles for all elements */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: 'Roboto', sans-serif;
+}
+
+/* Body Styles */
+body {
+    margin: 0;
+    padding: 0;
+    font-weight: 200;
+    background-color: var(--color_beige);
+    color: var(--color_white);
+    display: flex;
+    flex-direction: column;
+    min-height: 100vh;
+}
+
+div.container {
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    margin-top: 10vw;
+}
+
+.dropzone {
+  border: medium dashed var(--color_grey);
+  border-radius: 12px;
+  padding: 24px;
+  text-align: center;
+  user-select: none;
+  cursor: pointer;
+}
+
+.dropzone.dragover {
+  border-color: var(--color_black);
+  background: var(--color_light_grey);
+}
+
+.dropzone .link {
+  text-decoration: underline;
+}
+
+.hint {
+  opacity: 0.7;
+  margin-top: 6px;
+  font-size: 0.9rem;
+}
+
+.actions {
+  margin-top: 12px;
+  display: flex;
+  gap: 8px;
+}
+
+.file-list {
+  margin-top: 12px;
+  padding-left: 18px;
+}
+
+.file-list li {
+  margin: 6px 0;
+  display: flex;
+  gap: 10px;
+  align-items: center;
+}
+
+.file-name {
+  flex: 1;
+}
+
+button {
+    background-color: var(--color_black);
+    color: var(--color_white);
+    border-radius: 5px;
+    padding: 10px 20px;
+    border: none;
+    font-size: 1em;
+    cursor: pointer;
+    transition: background-color 0.1s ease;
+}
+
+button:hover {
+    background-color: var(--color_dark_grey);
+}
+
+button:disabled {
+    opacity: 0.5;
+    cursor: not-allowed;
+}

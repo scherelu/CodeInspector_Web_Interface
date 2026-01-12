@@ -1,0 +1,25 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>CodeInspector</title>
+    <link rel="stylesheet" href="assets/css/styles.css">
+    <link rel="icon" type="image/x-icon" href="assets/images/code-review.png">
+</head>
+<div class="container">
+    <div id="dropzone" class="dropzone" role="button" tabindex="0" aria-label="Upload files">
+        <p><strong>Drag & drop</strong> your files here, or <span class="link">browse</span></p>
+        <p class="hint">Accepted: .java</p>
+        <input id="fileInput" type="file" accept=".java" multiple hidden />
+    </div>
+    <div class="actions">
+        <button id="clearBtn" type="button">Clear</button>
+        <button id="uploadBtn" type="button">Upload</button>
+    </div>
+
+    <ul id="fileList" class="file-list"></ul>
+
+    <div id="status" class="status"></div>
+</div>
+</html>
